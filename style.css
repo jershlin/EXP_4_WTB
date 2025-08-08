@@ -1,0 +1,174 @@
+/* Reset and Box-Sizing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Box Sizing */
+}
+
+/* Background & body font */
+body {
+    background: linear-gradient(135deg, #fefefe 0%, #d4e3fc 100%); /* Background properties */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Text formatting */
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+header {
+    background-color: #0077cc;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 119, 204, 0.4); /* Box Shadow */
+    position: sticky;
+    top: 0; /* Position Properties */
+    border-radius: 0 0 15px 15px; /* Rounded Borders */
+}
+
+header h1 {
+    font-weight: 700;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Navigation */
+nav {
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 28px;
+}
+
+nav a {
+    color: #daf0ff;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, opacity 0.3s ease; /* Hover Effects & Opacity */
+}
+
+nav a:hover {
+    background-color: #005fa3;
+    opacity: 0.85;
+}
+
+/* Main Section */
+main {
+    flex-grow: 1;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+/* Products Section */
+.products h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #004a99;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+/* Grid layout for products */
+.grid {
+    display: grid; /* Grid */
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+/* Card design */
+.card {
+    background-color: #ffffff;
+    border-radius: 12px; /* Rounded Borders */
+    box-shadow: 0 3px 12px rgba(0, 119, 204, 0.15); /* Box Shadow */
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0.95; /* Opacity */
+    transition: box-shadow 0.3s ease, transform 0.3s ease, opacity 0.3s ease; /* Hover Effects */
+    border: 1px solid #e0eaf7;
+}
+
+.card:hover {
+    box-shadow: 0 14px 40px rgba(0, 119, 204, 0.3);
+    transform: translateY(-8px) scale(1.03);
+    opacity: 1;
+    border-color: #0077cc;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    font-weight: 600;
+    color: #004a99;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #0077cc;
+    margin-bottom: 16px;
+}
+
+/* Button styling */
+button {
+    padding: 10px 24px;
+    background-color: #0077cc;
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 8px; /* Rounded Borders */
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 119, 204, 0.3); /* Box-Shadow */
+    transition: background-color 0.3s ease, opacity 0.3s ease; /* Hover Effects & Opacity */
+    width: 100%;
+}
+
+button:hover {
+    background-color: #005fa3;
+    opacity: 0.9;
+}
+
+/* Footer */
+footer {
+    background-color: #003e73;
+    color: #cce4ff;
+    text-align: center;
+    padding: 20px 0;
+    box-shadow: 0 -3px 12px rgba(0, 62, 115, 0.5); /* Box-Shadow */
+    border-radius: 15px 15px 0 0; /* Rounded Borders */
+    font-size: 0.95rem;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+    main {
+        margin: 20px 8px;
+        padding: 0 8px;
+    }
+    nav {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .card {
+        padding: 12px;
+    }
+    button {
+        padding: 10px;
+    }
+}
